@@ -1,0 +1,9 @@
+body { margin:0; font-family:Arial; }
+.hero {
+    background:#1abc9c; color:white;
+    text-align:center; padding:100px 20px;
+}
+button {
+    padding:15px 30px; background:white; border:none;
+    color:#1abc9c; font-size:18px; border-radius:8px;
+}
